@@ -1,0 +1,23 @@
+/* 
+  Legacy CSS file for previous portfolio styles. 
+  Migrated entirely to Tailwind v4 in app/globals.css 
+*/
+
+/* Helper for the cinematic wipe transition */
+.wipe-transition {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.8s cubic-bezier(0.85, 0, 0.15, 1);
+}
+
+.wipe-transition.active {
+    clip-path: inset(0 0 0 0);
+}
+
+.darkroom-blur {
+    filter: blur(10px) grayscale(100%) contrast(150%);
+    transition: filter 1s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.darkroom-blur:hover {
+    filter: blur(0px) grayscale(0%) contrast(100%);
+}
